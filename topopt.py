@@ -119,6 +119,7 @@ def main(nelx,nely,volfrac,penal,rmin,ft):
 	plt.savefig("./results/final_structure.jpg")
 	# save the optimized structured
 	op_structure = xPhys.reshape((nelx,nely)).T
+	np.save("./results/op_str.npy", op_structure)
 	# save op_structure to a file under results folder using np.savetxt
 
 	#raw_input("Press any key...")
